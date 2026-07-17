@@ -1,0 +1,110 @@
+<template>
+  <div class="container">
+    <div class="header">
+      <img src={aliLogo} class="logo"/>
+      <div class="search">
+        <input type="text" style="border:none; width:350px" placeholder="seductive women's lingerie cosplay sets">
+        <div class="srchBtn">
+          <img src={aliSearch} alt="" class="magnifying">
+        </div>
+      </div>
+      <div class="downloadApp">
+        <div class="qr"><img src={aliQr} alt="" style="height:28px; width: 28px"></div>
+        <p>Download the <br />AliExpress app</p>
+      </div>
+      <div class="login">
+        <div class="body"><img src={aliBody} alt="" style="height:28px; width: 38px"></div>
+        <p>Hello<br /><strong>Log in/Register</strong></p>
+      </div>
+      <img src={aliBasket} class="basket">
+    </div>
+    <div class="menu">
+      <div class="tab allCategories">
+        <img src={aliMenu} style="height: 40px; width: 40px" alt=""><a href="">Wszytkie kategorie</a>
+        <div class="dropdown-content">
+          <a href="#">Motoryzacja</a>
+          <a href="#">Urządzenia</a>
+          <a href="#">Odzież damska</a>
+          <a href="#">Odzież męska</a>
+          <a href="#">Meble</a>
+          <a href="#">Zabawki i gry</a>
+          <a href="#">Obuwie</a>
+          <a href="#">Zdrowie i uroda</a>
+          <a href="#">Przedłużanie włosów i peruki</a>
+          <a href="#">Biżuteria i akcesoria</a>
+          <a href="#">Artykuły dla zwierząt</a>
+          <a href="#">Telefony i akcesoria</a>
+        </div>
+      </div>
+      <div class="tab"><a href="">Local+</a></div>
+      <div class="tab"><a href="">Combined offers</a></div>
+      <div class="tab"><a href="">Choice</a></div>
+      <div class="tab"><a href="">Great deals</a></div>
+      <div class="tab"><a href="">AliExpress Buisness</a></div>
+      <div class="tab"><a href="">Automotive</a></div>
+      <div class="tab"><a href="">Devices</a></div>
+      <div class="tab"><a href="">Women's clothing</a></div>
+      <div class="tab"><a href="">Men's clothing</a></div>
+      <div class="tab"><a href="">Furniture</a></div>
+      <div class="tab"><a href="">More</a></div>
+    </div>
+    <div class="slider">
+      <div class="mySlides"><img src={aliSlide1} alt="" style="height:360px; width:100%"></div>
+      <div class="mySlides"><img src={aliSlide2} alt="" style="height:360px; width:100%"></div>
+      <div class="mySlides"><img src={aliSlide3} alt="" style="height:360px; width:100%"></div>
+      <button onclick={plusSlides} data-n="-1" class="prev">&lt;</button>
+      <button onclick={plusSlides} data-n="1" class="next">&gt;</button>
+    </div>
+    <div class="title">Okazje dnia</div>
+    <div class="dealsContainer">
+      <div class="deals multiDiscounts">
+        <h2>Multirabaty</h2>
+        <div class="badge badge-yellow"> 3+ od 11,99 zł &gt;</div>
+        <div class="productContainer">
+          <div class="product">
+            <img src={aliProduct3} alt="">
+            <p>4 szt. Nowe przynęty bioniczne Loach,...</p>
+            <div class="price">9,80zł</div>
+            <div class="meta">⭐ 4.3 | +900 sprzedano</div>
+          </div>
+          <div class="product">
+            <img src={aliProduct2} alt="">
+            <p>Naklejki na rowery 2025 Wodoodporne...</p>
+            <div class="price">13,81zł</div>
+            <div class="meta">⭐ 4.6 | 256 sprzedano</div>
+          </div>
+          <div class="product">
+            <img src={aliProduct1} alt="">
+            <p>MEROCA MTB automatyczny pedał...</p>
+            <div class="price">107,25zł</div>
+            <div class="meta">⭐ 4.8 | 107 sprzedano</div>
+          </div>
+        </div>
+      </div>
+      <div class="deals greatDeals">
+        <h2>Świetne oferty</h2>
+        <div class="badge badge-red">🕒 Kończy się za: 00:34:48 &gt;</div>
+        <div class="productContainer">
+          <div class="product">
+            <img src={aliProduct4} alt="">
+            <p>MileCity 1 26" Electric Bike for Commuting,...</p>
+            <div class="price black-price">2 413,25zł</div>
+            <div class="meta discount">-4%</div>
+          </div>
+          <div class="product">
+            <img src={aliProduct5} alt="">
+            <p>46-częściowy zestaw narzędzi rodzinnych...</p>
+            <div class="price black-price">24,52zł</div>
+            <div class="meta discount">-15%</div>
+          </div>
+          <div class="product">
+            <img src={aliProduct6} alt="">
+            <p>Nowe 1-12 szt. Brokatowe Pierogi...</p>
+            <div class="price black-price">18,93zł</div>
+            <div class="meta discount">-16%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
